@@ -106,7 +106,7 @@ Real student note for a different module ("Delegating Tasks – Time Management"
 reference example for what the agent reads on the handwriting side — a vocabulary list (English
 term, Hindi translation) followed by numbered action points:
 
-![Handwritten note: Delegating Tasks - Time Management, a vocabulary list with Hindi translations, and 10 numbered action points](images/handwritten-note-example.png)
+[Handwritten note: Delegating Tasks - Time Management, a vocabulary list with Hindi translations, and 10 numbered action points]
 
 Transcribed content:
 
